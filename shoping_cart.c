@@ -33,7 +33,7 @@ int main(){
 
     total = product_price * product_quantity;
 
-    printf("Your total is %d", total);
+    printf("Your total is %d$ for %d %ss.", total, product_quantity, product);
 
 
 
