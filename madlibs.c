@@ -31,7 +31,7 @@ int main(){
         printf("Enter an adjective: ");
        fgets(adjective, sizeof(adjective), stdin);
 
-        printf("Enter a name of an animal): ");
+        printf("Enter a name of anM animal): ");
        fgets(animal, sizeof(animal), stdin);
 
         printf("Enter a verb in the ing form: ");
